@@ -1,0 +1,217 @@
+{
+  "authors": [
+    {
+      "id": 1,
+      "name": "Ana Silva",
+      "email": "ana@blog.com",
+      "avatar": "https://i.pravatar.cc/150?img=25",
+      "bio": "Dev full-stack apaixonada por JS e React"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Santos",
+      "email": "carlos@blog.com",
+      "avatar": "https://i.pravatar.cc/150?img=33",
+      "bio": "Engenheiro de software focado em cloud"
+    },
+    {
+      "id": 3,
+      "name": "Mariana Oliveira",
+      "email": "mariana@blog.com",
+      "avatar": "https://i.pravatar.cc/150?img=45",
+      "bio": "UX/UI Designer e front-end developer"
+    }
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "JavaScript",
+      "color": "#F7DF1E"
+    },
+    {
+      "id": 2,
+      "name": "React",
+      "color": "#61DAFB"
+    },
+    {
+      "id": 3,
+      "name": "Node.js",
+      "color": "#339933"
+    },
+    {
+      "id": 4,
+      "name": "CSS",
+      "color": "#1572B6"
+    },
+    {
+      "id": 5,
+      "name": "Docker",
+      "color": "#2496ED"
+    },
+    {
+      "id": 6,
+      "name": "Design",
+      "color": "#FF6B6B"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introdução ao React Hooks",
+      "slug": "introducao-react-hooks",
+      "excerpt": "Aprenda os fundamentos dos React Hooks.",
+      "content": "React Hooks mudaram a forma como desenvolvemos. Neste artigo exploramos useState e useEffect com exemplos práticos.",
+      "authorId": 1,
+      "tagIds": [1, 2],
+      "published": true,
+      "views": 15420,
+      "readTime": 8,
+      "publishedAt": "2024-11-15T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Docker para Iniciantes",
+      "slug": "docker-para-iniciantes",
+      "excerpt": "Guia prático sobre containers Docker.",
+      "content": "Docker simplifica o deployment de aplicações. Vamos aprender os conceitos básicos e comandos essenciais.",
+      "authorId": 2,
+      "tagIds": [5, 3],
+      "published": true,
+      "views": 23150,
+      "readTime": 12,
+      "publishedAt": "2024-11-10T14:30:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Design Systems na Prática",
+      "slug": "design-systems-pratica",
+      "excerpt": "Como criar componentes reutilizáveis.",
+      "content": "Um design system bem estruturado mantém consistência. Veja como criar e documentar seus componentes.",
+      "authorId": 3,
+      "tagIds": [2, 4, 6],
+      "published": true,
+      "views": 18900,
+      "readTime": 10,
+      "publishedAt": "2024-11-12T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "title": "JavaScript Moderno: ES6+",
+      "slug": "javascript-moderno-es6",
+      "excerpt": "Recursos essenciais do JavaScript moderno.",
+      "content": "Arrow functions, destructuring, spread operator e muito mais. Domine os recursos do ES6+.",
+      "authorId": 1,
+      "tagIds": [1],
+      "published": true,
+      "views": 27800,
+      "readTime": 7,
+      "publishedAt": "2024-11-05T11:20:00Z"
+    },
+    {
+      "id": 5,
+      "title": "CSS Grid vs Flexbox",
+      "slug": "css-grid-vs-flexbox",
+      "excerpt": "Quando usar cada um para layouts.",
+      "content": "Grid e Flexbox são poderosos. Entenda as diferenças e quando aplicar cada técnica de layout.",
+      "authorId": 3,
+      "tagIds": [4, 6],
+      "published": true,
+      "views": 19500,
+      "readTime": 6,
+      "publishedAt": "2024-11-03T13:00:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "authorName": "Ricardo Mendes",
+      "content": "Excelente artigo! Muito didático.",
+      "createdAt": "2024-11-15T12:30:00Z"
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "authorName": "Juliana Costa",
+      "content": "Poderia fazer sobre useContext?",
+      "createdAt": "2024-11-15T14:15:00Z"
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "authorName": "Patricia Oliveira",
+      "content": "Muito completo, já estou usando!",
+      "createdAt": "2024-11-11T10:20:00Z"
+    },
+    {
+      "id": 4,
+      "postId": 2,
+      "authorName": "Lucas Ferreira",
+      "content": "A parte prática foi esclarecedora.",
+      "createdAt": "2024-11-11T16:50:00Z"
+    },
+    {
+      "id": 5,
+      "postId": 3,
+      "authorName": "Amanda Santos",
+      "content": "Vou implementar na empresa!",
+      "createdAt": "2024-11-12T11:30:00Z"
+    },
+    {
+      "id": 6,
+      "postId": 4,
+      "authorName": "Bruno Almeida",
+      "content": "Todo dev deveria ler isso.",
+      "createdAt": "2024-11-09T08:15:00Z"
+    },
+    {
+      "id": 7,
+      "postId": 5,
+      "authorName": "Carla Rodrigues",
+      "content": "Finalmente entendi a diferença!",
+      "createdAt": "2024-11-09T15:40:00Z"
+    }
+  ],
+  "likes": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": "user_123"
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "userId": "user_456"
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "userId": "user_123"
+    },
+    {
+      "id": 4,
+      "postId": 2,
+      "userId": "user_789"
+    },
+    {
+      "id": 5,
+      "postId": 3,
+      "userId": "user_456"
+    },
+    {
+      "id": 6,
+      "postId": 4,
+      "userId": "user_123"
+    },
+    {
+      "id": 7,
+      "postId": 4,
+      "userId": "user_789"
+    },
+    {
+      "id": 8,
+      "postId": 5,
+      "userId": "user_456"
+    }
+  ]
+}
